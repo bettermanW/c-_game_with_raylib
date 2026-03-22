@@ -1,5 +1,5 @@
 #include <raylib.h>
-#include "spaceship.h"
+#include "game.h"
 
 int main()
 {
@@ -12,14 +12,15 @@ int main()
     InitWindow(screenWidth, screenHeight, "my C++ space invaders");
     SetTargetFPS(60);
 
-    Spaceship spaceship;
+    Game game;
 
     while (!WindowShouldClose())
     {
         BeginDrawing();
         ClearBackground(DARKGRAY);
 
-        spaceship.Draw();
+        game.Draw();
+        game.HandleInput();
         EndDrawing();
     }
 
