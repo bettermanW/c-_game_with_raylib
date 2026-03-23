@@ -8,8 +8,9 @@ private:
     /* data */
     Vector2 position;
     int speed;
-    bool active;
+    
 public:
+bool active;
     Laser(Vector2 position, int speed);
     ~Laser();
     void Draw();

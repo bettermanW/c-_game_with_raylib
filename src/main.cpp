@@ -1,6 +1,7 @@
 #include <raylib.h>
 #include "game.h"
 #include "laser.h"
+#include "obstacle.hpp"
 
 int main()
 {
@@ -14,7 +15,6 @@ int main()
     SetTargetFPS(60);
 
     Game game;
-    Laser laser = Laser({100, 100}, 7);
 
     while (!WindowShouldClose())
     {
