@@ -15,5 +15,6 @@ bool active;
     ~Laser();
     void Draw();
     void Update();
+    Rectangle getRect();
 };
 

@@ -28,6 +28,8 @@ private:
     float mysteryShipSpawnInterval;
     float timeLastSpawn;
 
+    void CheckForCollisions();
+
 
 public:
     Game(/* args */);

@@ -19,3 +19,5 @@ Rectangle Block::getRect()
     rect.height = 3;
     return rect;
 }
+
+
