@@ -98,6 +98,8 @@ Game::Game(/* args */)
     aliensDirection = 1;
     timeLastAlienFired = 0.0;
     mysteryShip.Spawn();
+    timeLastSpawn = 0.0;
+    mysteryShipSpawnInterval = GetRandomValue(10, 20);
 
 }
 
@@ -133,6 +135,12 @@ void Game::Draw()
 
 void Game::Update()
 {
+    double currentTime = GetTime();
+    if(currentTime - timeLastSpawn > mysteryShipSpawnInterval) {
+        mysteryShip.Spawn();
+        timeLastSpawn = GetTime();
+        mysteryShipSpawnInterval = GetRandomValue(10, 20);
+    }
     for (auto&laser : spaceship.lasers)
     {
         laser.Update();

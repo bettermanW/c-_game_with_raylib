@@ -25,6 +25,9 @@ private:
     void AlienShootLaser();
     MysteryShip mysteryShip;
 
+    float mysteryShipSpawnInterval;
+    float timeLastSpawn;
+
 
 public:
     Game(/* args */);
