@@ -97,6 +97,7 @@ Game::Game(/* args */)
     aliens = CreateAliens();
     aliensDirection = 1;
     timeLastAlienFired = 0.0;
+    mysteryShip.Spawn();
 
 }
 
@@ -127,6 +128,7 @@ void Game::Draw()
     {
         alser.Draw();
     }
+    mysteryShip.Draw();
 }
 
 void Game::Update()
@@ -142,6 +144,7 @@ void Game::Update()
     }
 
     DeleteInactiveLasers();
+    mysteryShip.Update();
     std::cout << spaceship.lasers.size() << std::endl;
 }
 

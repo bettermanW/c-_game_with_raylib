@@ -3,6 +3,7 @@
 #include "spaceship.h"
 #include "obstacle.hpp"
 #include "alien.h"
+#include "mysteryship.h"
 
 class Game
 {
@@ -22,6 +23,7 @@ private:
     constexpr static float alienLaserShootInterval = 0.35;
     float timeLastAlienFired;
     void AlienShootLaser();
+    MysteryShip mysteryShip;
 
 
 public:
